@@ -1,0 +1,5 @@
+# Local packages are intentionally not committed to GitHub.
+/packages/*.deb
+/packages/**/*.deb
+/logs/*.log
+/.packages.conf.*
